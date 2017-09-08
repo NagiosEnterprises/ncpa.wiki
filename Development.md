@@ -1,2 +1,2 @@
-The NCPA development wiki should explain some of the things that we are working on in NCPA, how to build things, the layout of the repository, and other development related notes.
+The NCPA development wiki will explain some of the ideas, processes, and integrations that we are being developed for NCPA. It will also explain how to build the binaries, the layout of the repository, how to create a development environment, and other development related notes.
 
